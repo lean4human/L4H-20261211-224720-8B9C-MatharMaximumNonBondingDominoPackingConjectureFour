@@ -24,6 +24,30 @@
           "value": "该猜想给出一类具有指定边长条件的矩形棋盘上，两两不相接骨牌的精确最大摆放数。"
         }
       },
+      "review": {
+        "boundary_cases": "A zero side divisible by four admits only the empty packing and gives a maximum of zero. The odd side may be three. Figure Two illustrates the positive four-by-three boundary board.",
+        "correspondence": {
+          "conclusion": "The maximum number of legal dominoes equals one quarter of the board area. The Lean proposition requires a legal packing of that size and an upper bound for every legal packing.",
+          "correspondence": "Definition One counts placements of a fixed size, so the count is positive exactly when such a packing exists. Applying Definition Two gives the two cardinality conditions directly.",
+          "definitions": "A board is indexed by pairs of natural numbers below its row and column counts. A domino consists of two adjacent cells, and cells belonging to distinct dominoes are separated by Manhattan distance at least two.",
+          "hypotheses": "The source permits either orientation. One side must be divisible by four while the other must be an odd integer at least three.",
+          "reviewer": "site-review-qXK5eE0AMErJvEBV3aCfl8cu8gs24Lz39pn6aUrXtCw",
+          "scope": "The source is Mathar’s original Conjecture Four. Page eleven’s Conjecture One is a separate question about placements of exactly two dominoes.",
+          "source_statement": "Richard J. Mathar states the target in Conjecture Four on page twelve of the first preprint version. Definitions One and Two on pages one and two identify the placements and their maximum filling."
+        },
+        "dependencies": "The target imports Mathlib and uses natural numbers, finite sets and natural-number distance. Source correspondence uses the paper’s two definitions and its row-column symmetry.",
+        "domains": "Both side lengths are natural numbers. Each cell belongs to the finite rectangular grid, each domino is an unordered pair of distinct cells, and a placement is a finite set of dominoes.",
+        "evidence": {
+          "audit_sha256": "af471ad11ca8d7e32b618526a4bafb58aba4709da7aaa05de19c1a8d8bb1f40a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e87504ec7aa80b5ea14c863878d7cb6789f2325d9977b8d674d3530975566503"
+        },
+        "nonvacuity": "The side conditions admit the four-by-three board and its transpose. The empty packing makes the set of feasible sizes nonempty on every board, as stated in Equation Two.",
+        "preparer": "site-publication-ca270dc8c3afed01487b19d579af1159c1dfb134",
+        "reviewer": "site-review-qXK5eE0AMErJvEBV3aCfl8cu8gs24Lz39pn6aUrXtCw",
+        "source_sha256": "4e5b292ea19ab03b9d6ed2f82797a825b6d120c995f1febecaf2cd37e9a41b70",
+        "target_digest": "aa16f1916fdeeebe38a29758f9ef3eb3f3f490abb472d2266628d558d4d0c40b"
+      },
       "source": {
         "authors": [
           "Richard J. Mathar"
@@ -34,7 +58,7 @@
         "revision": "ca270dc8c3afed01487b19d579af1159c1dfb134",
         "sha256": "4e5b292ea19ab03b9d6ed2f82797a825b6d120c995f1febecaf2cd37e9a41b70"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "aa16f1916fdeeebe38a29758f9ef3eb3f3f490abb472d2266628d558d4d0c40b"
     }
   }
