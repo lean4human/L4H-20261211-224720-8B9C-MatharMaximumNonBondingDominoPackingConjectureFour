@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "If either dimension is zero, no witness cell meets the strict bounds, and a packing on that board has no dominoes.",
+      "clause": "board-and-domino",
+      "conclusion": "The finite set of the two witnesses defines one unordered horizontal or vertical domino, with each coordinate bounded by its own board dimension.",
+      "definitions": "The four coordinate bounds place both witnesses on the board. Manhattan distance one forces distinct cells sharing a side.",
+      "dependencies": "The sum of the two absolute coordinate differences is the Manhattan distance used in the first section.",
+      "hypotheses": "The board and domino definitions apply throughout the natural-number domain. The conjecture restricts the dimensions in a separate implication.",
+      "nonvacuity": "The cells in row zero and columns zero and one form an admissible domino on the four-by-three board.",
+      "quantifiers": "The target considers every pair of natural-number dimensions and requires two witness cells for each domino in the proposed packing.",
+      "scope_and_credit": "The board and adjacent-cell domino are Mathar’s definitions on page one, which also serve the other conjectures in the paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The pairwise requirement is vacuous for empty and singleton packings. Dominoes with only corner contact satisfy it.",
+      "clause": "non-bonding",
+      "conclusion": "Together the two conditions require valid individual dominoes and cross-domino distances at least two, as required for a non-bonding placement.",
+      "definitions": "Distance zero identifies overlap and a distance of one identifies a shared side. Grid cells sharing only a corner have distance two.",
+      "dependencies": "The separation rule uses the sum of the same two coordinate distances as the adjacency rule for cells within a domino.",
+      "hypotheses": "The premise of distinctness excludes comparisons of a domino with itself. The preceding condition puts all cells of both dominoes on the board.",
+      "nonvacuity": "A four-by-three board admits vertical dominoes in the first and third columns across the first two rows, with cross-domino distances at least two.",
+      "quantifiers": "For every pair of distinct dominoes in a packing, the condition applies to every cell of the first and every cell of the second.",
+      "scope_and_credit": "Mathar gives the Manhattan separation criterion on page one and uses it for the placements in Definition One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When there are no board cells, the empty packing is the sole arrangement, and the maximum in Definition Two is zero.",
+      "clause": "placement-and-maximum",
+      "conclusion": "A feasible size is maximal when every legal packing has at most that many dominoes. Equation Four takes the maximum of exactly these feasible sizes.",
+      "definitions": "Arrangements are finite sets of unordered dominoes at fixed positions. Distinct placements related by rotations or reflections remain distinct.",
+      "dependencies": "A positive count at a given size is equivalent to a legal packing of that cardinality. Lean accordingly uses cardinalities and existence.",
+      "hypotheses": "The feasible sizes are bounded because the board is finite and each domino occupies two distinct cells. Equation Two gives feasibility of zero.",
+      "nonvacuity": "The empty arrangement supplies a feasible size on every board, and Figure Two gives nonempty packings for the four-by-three board.",
+      "quantifiers": "Definition One ranges over arrangements of a specified size. Lean uses an existential over placements for feasibility and a universal over placements for maximality.",
+      "scope_and_credit": "The maximum statistic is Mathar’s Definition Two. The text before Equation Three states the convention on distinct symmetric arrangements.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The odd length one is outside the hypothesis. A zero dimension divisible by four is allowed, as in the source’s zero-row convention.",
+      "clause": "side-length-scope",
+      "conclusion": "In either branch the area is divisible by four, so the natural quotient in the conclusion gives the exact quarter area.",
+      "definitions": "Odd means congruence to one modulo two for a natural number. Divisibility requires the other dimension to be a multiple of four.",
+      "dependencies": "Equation One supports interchanging dimensions. The identification of oddness with residue one uses natural-number arithmetic.",
+      "hypotheses": "The lower bound of three applies to the odd dimension of each branch. Interchanging the dimensions interchanges the branches.",
+      "nonvacuity": "The four-by-three and three-by-four boards witness both orientations with positive side lengths and the smallest permitted odd side.",
+      "quantifiers": "Every pair of natural-number dimensions is considered. The two disjuncts express the source phrase either row count or column count.",
+      "scope_and_credit": "Richard J. Mathar specifies the divisibility, parity and lower-bound condition in Conjecture Four on page twelve.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a zero side, the empty packing attains cardinality zero without any cell witnesses.",
+      "clause": "attainment",
+      "conclusion": "The existential conjunct requires a legal packing of exactly one quarter of the board area, giving the lower bound required by the equality.",
+      "definitions": "The existential witness is a finite set satisfying the packing predicate. Its cardinality counts the dominoes placed.",
+      "dependencies": "Equation Four maximizes the sizes with positive count. Attainment is part of the claimed equality in Conjecture Four.",
+      "hypotheses": "Either side may supply divisibility by four. In each case the natural quotient is the exact value given by the source formula.",
+      "nonvacuity": "Page three’s Figure Five shows arrangements with seven dominoes on a seven-by-four board in the conjecture’s domain.",
+      "quantifiers": "For each board satisfying the stated hypotheses there must exist a legal placement with the specified number of dominoes.",
+      "scope_and_credit": "The conjectured value is Mathar’s. The source figures and tables show attainment in finite cases within the conjecture’s scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If either side is zero, there are no grid cells and every legal packing is empty, yielding the stated upper bound of zero.",
+      "clause": "upper-bound",
+      "conclusion": "Every legal packing has at most one quarter of the board area in dominoes. This bound and attainment give the source’s maximum equality.",
+      "definitions": "The upper bound uses the same legal packing predicate and cardinality as the existential condition for attainment.",
+      "dependencies": "Equation Four selects the sizes with positive count. The upper bound on all packings therefore bounds exactly the sizes maximized in the source.",
+      "hypotheses": "The board must satisfy one of the two side-length branches. The packing must meet the coordinate bounds, adjacency and separation conditions.",
+      "nonvacuity": "The condition also covers positive boards. Figure Two shows three dominoes placed on a four-by-three board in the conjecture’s domain.",
+      "quantifiers": "For each board in the hypothesis, the universal quantifier tests every legal packing, regardless of orientations or positions of the dominoes.",
+      "scope_and_credit": "Table Thirteen reports maxima for a finite range of boards. Conjecture Four states the bound for all dimensions in its hypotheses.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e87504ec7aa80b5ea14c863878d7cb6789f2325d9977b8d674d3530975566503",
+  "repository": "lean4human/L4H-20261211-224720-8B9C-MatharMaximumNonBondingDominoPackingConjectureFour",
+  "reviewer_operation": "site-review-qXK5eE0AMErJvEBV3aCfl8cu8gs24Lz39pn6aUrXtCw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement is Richard J. Mathar’s Conjecture Four from the first version of the preprint. The opening paragraphs and Definition One give the board, dominoes and arrangements. Definition Two and Equation Four give the meaning of the maximum. The formalization preserves both orientations, nonnegative dimensions, the lower bound on the odd side, pairwise cell separation, attainment and universal boundedness. The adjacent conjectures are separate claims.",
+  "source_digest": "4e5b292ea19ab03b9d6ed2f82797a825b6d120c995f1febecaf2cd37e9a41b70",
+  "target_id": "proposition"
+}
