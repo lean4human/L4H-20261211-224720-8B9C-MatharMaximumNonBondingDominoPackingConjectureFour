@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-224720-8B9C-MatharMaximumNonBondingDominoPackingConjectureFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "On a rectangular grid of $r$ rows and $c$ columns, a domino covers two squares that share an edge. A placement is non-bonding if every square covered by one domino has Manhattan distance at least two from every square covered by any other domino. This permits corner contact and excludes overlap and edge contact.\n\nLet $D(r,c,d)$ count placements of exactly $d$ non-bonding dominoes. Distinct placements are counted separately even when related by a symmetry of the board. The maximum number of dominoes that can be placed is\n$$\n\\bar d(r,c)=\\max\\{d\\in\\mathbb{Z}_{\\ge 0}\\mid D(r,c,d)>0\\}.\n$$\n\nIf one side length is a multiple of four and the other is an odd integer at least three, Mathar conjectures that\n$$\n\\bar d(r,c)=\\frac{rc}{4}.\n$$",
+          "title": "Mathar’s conjecture on the maximum number of non-bonding dominoes on boards with one odd side",
+          "value": "The conjecture gives an exact maximum for non-bonding domino packings on a family of rectangular boards with prescribed side lengths."
+        },
+        "zh": {
+          "statement": "在由 $r$ 行、$c$ 列单位方格组成的矩形棋盘上，每块骨牌覆盖两个共边的方格。若任意分属不同骨牌的两个方格的曼哈顿距离均至少为二，就称这种摆法是不相接的。骨牌可以在角点相触，不能重叠或共边。\n\n设 $D(r,c,d)$ 为恰好摆放 $d$ 块两两不相接骨牌的摆法数。经棋盘对称变换得到的不同摆法分别计数。骨牌的最大摆放数为\n$$\n\\bar d(r,c)=\\max\\{d\\in\\mathbb{Z}_{\\ge 0}\\mid D(r,c,d)>0\\}.\n$$\n\n若一边长是四的倍数，另一边长是至少为三的奇数，Mathar 猜想\n$$\n\\bar d(r,c)=\\frac{rc}{4}.\n$$",
+          "title": "Mathar 关于一边为奇数的矩形棋盘上不相接骨牌最大摆放数的猜想",
+          "value": "该猜想给出一类具有指定边长条件的矩形棋盘上，两两不相接骨牌的精确最大摆放数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Richard J. Mathar"
+        ],
+        "locator": "Section Three, page twelve, Conjecture Four. The counting and maximum filling are defined in Section One, Definitions One and Two.",
+        "path": "README.md",
+        "prior_credit": "Richard J. Mathar stated the conjecture and tabulated maximum fillings for finite boards in the cited paper.",
+        "revision": "ca270dc8c3afed01487b19d579af1159c1dfb134",
+        "sha256": "4e5b292ea19ab03b9d6ed2f82797a825b6d120c995f1febecaf2cd37e9a41b70"
+      },
+      "state": "preparing",
+      "target_digest": "aa16f1916fdeeebe38a29758f9ef3eb3f3f490abb472d2266628d558d4d0c40b"
+    }
+  }
 }
